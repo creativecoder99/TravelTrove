@@ -1,0 +1,14 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="parisGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#cdb4db;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffc8dd;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#parisGrad1)"/>
+  <rect x="380" y="450" width="40" height="150" fill="#4a4a4a"/>
+  <polygon points="350,450 400,150 450,450" fill="#6c757d"/>
+  <circle cx="400" cy="100" r="15" fill="#ffd60a"/>
+  <path d="M 0 550 Q 400 500 800 550 L 800 600 L 0 600 Z" fill="#52b788"/>
+  <text x="400" y="580" font-family="Arial, sans-serif" font-size="42" fill="#4a4a4a" text-anchor="middle" font-weight="bold">PARIS</text>
+</svg>

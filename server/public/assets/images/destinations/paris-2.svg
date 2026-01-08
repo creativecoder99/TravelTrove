@@ -1,0 +1,9 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#e9ecef"/>
+  <rect x="100" y="200" width="600" height="300" fill="#8d99ae"/>
+  <rect x="120" y="220" width="150" height="200" fill="#fff"/>
+  <rect x="300" y="220" width="150" height="200" fill="#fff"/>
+  <rect x="480" y="220" width="150" height="200" fill="#fff"/>
+  <ellipse cx="400" cy="100" rx="200" ry="50" fill="#ffd60a" opacity="0.6"/>
+  <text x="400" y="550" font-family="Arial, sans-serif" font-size="36" fill="#2b2d42" text-anchor="middle">Louvre Museum</text>
+</svg>

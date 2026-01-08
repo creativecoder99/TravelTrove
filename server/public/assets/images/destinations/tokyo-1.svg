@@ -1,0 +1,15 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tokyoGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff006e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8338ec;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#tokyoGrad1)"/>
+  <rect x="150" y="100" width="80" height="400" fill="#dee2e6" opacity="0.9"/>
+  <rect x="300" y="150" width="80" height="350" fill="#adb5bd" opacity="0.9"/>
+  <rect x="450" y="80" width="80" height="420" fill="#6c757d" opacity="0.9"/>
+  <rect x="600" y="120" width="80" height="380" fill="#495057" opacity="0.9"/>
+  <circle cx="650" cy="180" r="40" fill="#ffd60a"/>
+  <text x="400" y="560" font-family="Arial, sans-serif" font-size="48" fill="white" text-anchor="middle" font-weight="bold">TOKYO</text>
+</svg>

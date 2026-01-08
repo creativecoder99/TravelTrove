@@ -1,0 +1,16 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="santoriniGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4cc9f0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4895ef;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#santoriniGrad)"/>
+  <ellipse cx="400" cy="150" rx="100" ry="30" fill="#ffd60a" opacity="0.9"/>
+  <path d="M 0 400 Q 200 350 400 380 T 800 400 L 800 600 L 0 600 Z" fill="#f8f9fa"/>
+  <circle cx="200" cy="380" r="30" fill="#4361ee"/>
+  <rect x="180" y="410" width="40" height="60" fill="#fff"/>
+  <circle cx="500" cy="370" r="25" fill="#4361ee"/>
+  <rect x="485" y="395" width="30" height="50" fill="#fff"/>
+  <text x="400" y="560" font-family="Arial, sans-serif" font-size="42" fill="white" text-anchor="middle" font-weight="bold">SANTORINI</text>
+</svg>
